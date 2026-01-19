@@ -10,9 +10,12 @@
 </head>
 
 <body>
-    <table width="100%" height="100%" border="0" cellpadding="0" cellspacing="0">
+    <%-- 13라인: style 속성으로 width와 height 통합 --%>
+    <table border="0" cellpadding="0" cellspacing="0" style="width: 100%; height: 100%;">
         <tr>
-            <td width="100%" height="100%" align="center" valign="middle" style="padding-top: 150px;"><table border="0" cellspacing="0" cellpadding="0">
+            <%-- 15라인: 기존 padding-top과 width, height를 style 안에 통합 --%>
+            <td align="center" valign="middle" style="width: 100%; height: 100%; padding-top: 150px;">
+                <table border="0" cellspacing="0" cellpadding="0">
                     <tr>
                         <td class="<spring:message code='image.errorBg' />">
                             <span style="font-family: Tahoma; font-weight: bold; color: #000000; line-height: 150%; width: 440px; height: 70px;"></span>
